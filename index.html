@@ -20,7 +20,7 @@
 
 <main>
 <section class="banner">
- <video class="bn-vid" src="/assets/video/banner-rr.mp4" poster="/assets/video/banner-rr-poster.jpg" autoplay muted loop playsinline preload="auto" width="1920" height="732" aria-label="Recetas Rápidas y Saludables: recetas rápidas en 30 minutos"></video>
+ <div class="bn-vids" role="img" aria-label="Libros de cocina CusinaVitalia: Recetas Rápidas y Saludables, Dieta Mediterránea, Postres Saludables sin Azúcar y Dieta Detox"><video class="on" src="/assets/video/banner-libros-1.mp4" poster="/assets/video/banner-libros-poster.jpg" autoplay muted playsinline preload="auto"></video><video src="/assets/video/banner-libros-2.mp4" muted playsinline preload="none"></video><video src="/assets/video/banner-libros-3.mp4" muted playsinline preload="none"></video><video src="/assets/video/banner-libros-4.mp4" muted playsinline preload="none"></video></div><script>(function(){var v=[].slice.call(document.querySelectorAll(".bn-vids video"));if(!v.length)return;v.forEach(function(e,k){var n=v[(k+1)%v.length];e.muted=true;e.addEventListener("playing",function(){v.forEach(function(o){if(o!==e)o.classList.remove("on")});e.classList.add("on");if(n.preload!=="auto"){n.preload="auto";n.load()}});e.addEventListener("ended",function(){n.currentTime=0;var p=n.play();if(p&&p.catch)p.catch(function(){})})})})()</script>
  <div class="bn-in mod cream"><div class="wrap"><div class="bn-card">
   <h1>Recetas saludables que de verdad apetecen.</h1>
   <p>Platos fáciles, con ingredientes de supermercado y fotos reales. Todas salen de nuestros libros de cocina.</p>
