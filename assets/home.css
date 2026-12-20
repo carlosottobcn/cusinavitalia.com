@@ -24,7 +24,8 @@ nav.main a:hover{color:#fff;text-decoration:underline;text-underline-offset:7px}
 
 /* banner */
 .banner{position:relative}
-.banner picture img,.banner .bn-vid{display:block;width:100%;height:auto;min-height:420px;max-height:640px;object-fit:cover}
+.banner picture img{width:100%;height:auto;min-height:420px;max-height:640px;object-fit:cover}
+.banner .bn-vid{display:block;width:100%;height:auto;aspect-ratio:1920/732}
 .bn-in{display:block}
 .bn-card{display:grid;grid-template-columns:1.2fr 1fr;gap:20px 60px;align-items:end;padding:48px 0 0}
 .bn-card .srch{grid-column:2;grid-row:1/span 2;align-self:center}
@@ -150,7 +151,7 @@ footer.site{padding:64px 0 0}
 @media (max-width:980px){
  body{font-size:16px}
  nav.main{justify-content:flex-start;overflow-x:auto;gap:22px;white-space:nowrap}.logo img{height:70px}
- .banner picture img,.banner .bn-vid{min-height:0}.bn-card{grid-template-columns:1fr;padding:26px 0 6px;gap:14px}.bn-card .srch{grid-column:1;grid-row:auto}.bn-card h1{font-size:1.7rem}
+ .banner picture img{min-height:0}.bn-card{grid-template-columns:1fr;padding:26px 0 6px;gap:14px}.bn-card .srch{grid-column:1;grid-row:auto}.bn-card h1{font-size:1.7rem}
  .catband{margin-top:50px;padding:26px 0}.cb{flex-wrap:wrap;gap:12px}.cb a{min-width:0;flex:1 1 40%;margin:0;font-size:1.05rem;padding:9px 12px}.cb a+a::before{display:none}
  .bk{grid-template-columns:repeat(2,1fr);gap:34px 16px}.bk img{height:220px}
  .intro{flex-direction:column;align-items:stretch;padding-top:34px;gap:24px}.intro h1{font-size:2.4rem}.srch{width:100%}
