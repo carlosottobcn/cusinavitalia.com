@@ -301,3 +301,12 @@ footer.site .ft a:hover,footer.site .langs a:hover{color:#fff}
 footer.site .ft h4,footer.site .soc a{color:#fff}
 footer.site .copy{border-top-color:rgba(255,255,255,.18)}
 @media (max-width:980px){.mant{padding:56px 0 64px}.mant h2{font-size:1.9rem}}
+
+/* selector de idioma (29-dic-2026) */
+.hd-side.r{display:flex;align-items:center;gap:14px}
+.lsw{display:flex;gap:8px}
+.lsw a{width:36px;height:36px;border-radius:50%;border:1.5px solid rgba(216,180,106,.75);color:#f1ece2;font-family:M,sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.06em;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s,border-color .2s}
+.lsw a:hover{border-color:#d8b46a;color:#fff;background:rgba(216,180,106,.18)}
+.lsw a.on{background:#d8b46a;border-color:#d8b46a;color:#033335}
+@media (max-width:980px){.hd{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.lsw{gap:3px}.lsw a{width:24px;height:24px;font-size:.56rem;letter-spacing:.02em;border-width:1.2px}.hd-side.r .sbtn{display:none}}
+@media (max-width:420px){.hd.wrap{padding-left:16px;padding-right:16px}}
